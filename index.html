@@ -73,6 +73,7 @@
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;letter-spacing:.02em}
   .brand small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--ink2);font-weight:700;line-height:1.2}
   .brand-logo{height:40px;width:auto;display:block}
+  .logo-picture{display:contents}
   .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .hero-logo-img{width:min(860px,100%);height:auto;display:block;margin:14px 0 2px}
   .foot-logo{height:34px;width:auto;display:block}
@@ -337,7 +338,7 @@
 <div class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#top" aria-label="Me𝄞U トップへ">
-      <img class="brand-logo" src="assets/logo-wide.jpg" alt="Me𝄞U" width="1012" height="460" />
+      <picture class="logo-picture"><source media="(prefers-color-scheme: dark)" srcset="assets/logo-wide-dark.png" /><img class="brand-logo" src="assets/logo-wide.png" alt="Me𝄞U" width="1012" height="460" /></picture>
     </a>
     <nav class="navlinks" aria-label="メインナビゲーション">
       <a href="#video">VIDEO</a>
@@ -353,7 +354,7 @@
 
 <header class="hero" aria-label="Me𝄞U 紹介">
   <div class="hero-copy">
-    <img class="hero-logo-img" src="assets/logo-wide.jpg" alt="Me𝄞U" width="1012" height="460" />
+    <picture class="logo-picture"><source media="(prefers-color-scheme: dark)" srcset="assets/logo-wide-dark.png" /><img class="hero-logo-img" src="assets/logo-wide.png" alt="Me𝄞U" width="1012" height="460" /></picture>
     <h1 class="sr-only">Me𝄞U</h1>
     <p class="hero-intro">日本のボカロP／音楽プロデューサー。2026年より活動を開始。楽曲やMVを一貫して企画・制作。</p>
     <p class="hero-theme">「日常の陰にあたたかな灯を」をテーマに、音楽を制作している。</p>
@@ -513,7 +514,7 @@
 
 <footer>
   <div class="wrap">
-    <span class="foot-brand"><img class="foot-logo" src="assets/logo-wide.jpg" alt="Me𝄞U" width="1012" height="460" loading="lazy" /></span>
+    <span class="foot-brand"><picture class="logo-picture"><source media="(prefers-color-scheme: dark)" srcset="assets/logo-wide-dark.png" /><img class="foot-logo" src="assets/logo-wide.png" alt="Me𝄞U" width="1012" height="460" loading="lazy" /></picture></span>
     <p class="fine">Me𝄞U — ボカロP アーティストページ</p>
   </div>
 </footer>
