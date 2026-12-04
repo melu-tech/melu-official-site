@@ -326,10 +326,10 @@
   .field-row dd{margin:0;font-size:.92rem}
   .field-row dd small{display:block;color:var(--ink2);font-size:.84rem;margin-top:2px}
 
-  /* completed logo artwork */
-  .hero-artwork{margin:30px 0 6px}
-  .hero-artwork img{width:min(620px,100%);height:auto;margin:0 auto;border:1px solid var(--line)}
-  .hero-artwork figcaption{font-size:.72rem;letter-spacing:.22em;font-weight:900;color:var(--ink3);text-align:center;margin-top:12px}
+  /* logo artwork in about */
+  .about-artwork{margin:0}
+  .about-artwork img{width:100%;height:auto;border:1px solid var(--line)}
+  .about-artwork figcaption{font-size:.72rem;letter-spacing:.22em;font-weight:900;color:var(--ink3);text-align:center;margin-top:12px}
 </style>
 </head>
 <body>
@@ -337,7 +337,7 @@
 <div class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#top" aria-label="Me𝄞U トップへ">
-      <img class="brand-logo" src="assets/logo-wide.jpg" alt="Me𝄞U" width="1206" height="548" />
+      <img class="brand-logo" src="assets/logo-wide.jpg" alt="Me𝄞U" width="1012" height="460" />
     </a>
     <nav class="navlinks" aria-label="メインナビゲーション">
       <a href="#video">VIDEO</a>
@@ -353,14 +353,10 @@
 
 <header class="hero" aria-label="Me𝄞U 紹介">
   <div class="hero-copy">
-    <img class="hero-logo-img" src="assets/logo-wide.jpg" alt="Me𝄞U" width="1206" height="548" />
+    <img class="hero-logo-img" src="assets/logo-wide.jpg" alt="Me𝄞U" width="1012" height="460" />
     <h1 class="sr-only">Me𝄞U</h1>
     <p class="hero-intro">日本のボカロP／音楽プロデューサー。2026年より活動を開始。楽曲やMVを一貫して企画・制作。</p>
     <p class="hero-theme">「日常の陰にあたたかな灯を」をテーマに、音楽を制作している。</p>
-    <figure class="hero-artwork">
-      <img src="assets/logo-full.jpg" alt="Me𝄞U ロゴ完成版 — 白とグレーを斜めに分けた背景に、黒いMとe、ト音記号、黄色い三日月のU" width="1206" height="1206" />
-      <figcaption>LOGO</figcaption>
-    </figure>
   </div>
 </header>
 
@@ -454,7 +450,11 @@
         <h2>ABOUT<span class="jp-sub">Me𝄞Uについて</span></h2>
       </div>
     </div>
-    <div class="about-layout" style="grid-template-columns:1fr">
+    <div class="about-layout">
+      <figure class="about-artwork">
+        <img src="assets/logo-full.jpg" alt="Me𝄞U ロゴ完成版 — 白と濃いグレーを斜めに分けた背景に、黒いMとe、ト音記号、黄色い三日月のU" width="1206" height="1206" />
+        <figcaption>LOGO</figcaption>
+      </figure>
       <div>
         <p class="about-lead">現実は思った以上に明るくない。失敗、恐怖、不安と向き合う毎日、そんな日常を送る人々に寄り添い、共感し、僅かな希望を見つけ、一緒に歩んでいける、そんな音楽を自身の経験や感性を頼りに、音楽を作ります。</p>
         <p class="about-text" lang="en" style="font-size:.86rem">Reality is not as bright as we might hope. Every day, people live facing failure, fear, and anxiety. Drawing on my own experiences and sensibilities, I create music that stays close to those living such days, empathizes with them, finds a small glimmer of hope, and walks alongside them.</p>
@@ -513,7 +513,7 @@
 
 <footer>
   <div class="wrap">
-    <span class="foot-brand"><img class="foot-logo" src="assets/logo-wide.jpg" alt="Me𝄞U" width="1206" height="548" loading="lazy" /></span>
+    <span class="foot-brand"><img class="foot-logo" src="assets/logo-wide.jpg" alt="Me𝄞U" width="1012" height="460" loading="lazy" /></span>
     <p class="fine">Me𝄞U — ボカロP アーティストページ</p>
   </div>
 </footer>
